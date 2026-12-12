@@ -266,7 +266,7 @@
   }
 
   (render[page] || render.about)();
-  document.title = `${PAGES[pageIdx].label} - ${S.nickname}'s Portfolio`;
+  document.title = page === 'about' ? `${S.name} - Portfolio` : `${PAGES[pageIdx].label} | ${S.name}`;
   observe();
 
   // keep the active tab visible in the scrollable nav (mobile)
